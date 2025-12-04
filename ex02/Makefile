@@ -3,10 +3,10 @@
 #                                                         :::      ::::::::    #
 #    Makefile                                           :+:      :+:    :+:    #
 #                                                     +:+ +:+         +:+      #
-#    By: codespace <codespace@student.42.fr>        +#+  +:+       +#+         #
+#    By: apaula-l <apaula-l@student.42sp.org.br>    +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2025/12/04 00:30:49 by codespace         #+#    #+#              #
-#    Updated: 2025/12/04 00:32:36 by codespace        ###   ########.fr        #
+#    Updated: 2025/12/04 19:35:01 by apaula-l         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
